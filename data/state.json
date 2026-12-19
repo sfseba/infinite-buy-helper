@@ -13,10 +13,10 @@
       "cycleNo": 1,
       "cycleStart": "2026-09-30",
       "cycleSeed": 3200,
-      "lastProcessed": "2026-12-16",
-      "refClose": 45.45,
+      "lastProcessed": "2026-12-17",
+      "refClose": 51.51,
       "pending": {
-        "basedOn": "2026-12-16",
+        "basedOn": "2026-12-17",
         "phase": "reverse",
         "unit": 362.224,
         "starPct": -14.0625,
@@ -474,5 +474,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T02:12:05.562Z"
+  "updatedAt": "2026-12-19T02:01:41.338Z"
 }
